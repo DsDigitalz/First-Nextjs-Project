@@ -26,6 +26,8 @@ export default function RootLayout({
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        // ✅ Add this prop to silence the warning on the body element
+        suppressHydrationWarning={true}
       >
         {children}
       </body>
